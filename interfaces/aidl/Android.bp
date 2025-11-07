@@ -282,3 +282,20 @@ aidl_interface {
         },
     ],
 }
+
+aidl_interface {
+    name: "vendor.xiaomi.hardware.mlipay",
+    device_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: [
+        "vendor/xiaomi/hardware/mlipay/*.aidl",
+    ],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}
