@@ -233,3 +233,20 @@ aidl_interface {
         },
     ],
 }
+
+aidl_interface {
+    name: "vendor.xiaomi.hardware.fx.tunnel",
+    device_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: [
+        "vendor/xiaomi/hardware/fx/tunnel/*.aidl",
+    ],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}
