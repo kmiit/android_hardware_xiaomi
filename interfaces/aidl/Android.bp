@@ -54,3 +54,20 @@ aidl_interface {
         },
     ],
 }
+
+aidl_interface {
+    name: "vendor.xiaomi.hardware.aidlbgservice",
+    device_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: [
+        "vendor/xiaomi/hardware/aidlbgservice/*.aidl",
+    ],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}
