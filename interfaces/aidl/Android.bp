@@ -88,3 +88,35 @@ aidl_interface {
         },
     ],
 }
+
+aidl_interface {
+    name: "vendor.xiaomi.hardware.camera.injection",
+    device_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: [
+        "vendor/xiaomi/hardware/camera/injection/*.aidl",
+    ],
+    imports: [
+        "android.hardware.camera.device-V2",
+        "android.hardware.common-V2",
+    ],
+    backend: {
+        cpp: {
+            enabled: false,
+        },
+        java: {
+            enabled: false,
+        },
+    },
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [
+                "android.hardware.camera.device-V2",
+                "android.hardware.common-V2",
+            ],
+        },
+    ],
+}
