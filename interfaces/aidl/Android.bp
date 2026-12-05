@@ -1,0 +1,22 @@
+//
+// SPDX-FileCopyrightText: 2020-2025 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+aidl_interface {
+    name: "com.fingerprints.fpc.extension",
+    device_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: ["com/fingerprints/fpc/extension/*.aidl"],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}
