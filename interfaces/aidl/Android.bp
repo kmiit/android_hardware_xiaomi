@@ -201,3 +201,18 @@ aidl_interface {
         },
     ],
 }
+
+aidl_interface {
+    name: "vendor.xiaomi.sensor.citsensorservice",
+    device_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: ["vendor/xiaomi/sensor/citsensorservice/*.aidl"],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}
