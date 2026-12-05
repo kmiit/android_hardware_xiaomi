@@ -369,3 +369,19 @@ aidl_interface {
         },
     ],
 }
+
+aidl_interface {
+    name: "vendor.xiaomi.hardware.framecapturemanager",
+    device_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: ["vendor/xiaomi/hardware/framecapturemanager/*.aidl"],
+    imports: ["android.hardware.common-V2"],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: ["android.hardware.common-V2"],
+        },
+    ],
+}
