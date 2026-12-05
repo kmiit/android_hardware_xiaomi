@@ -350,3 +350,22 @@ aidl_interface {
         },
     ],
 }
+
+aidl_interface {
+    name: "vendor.xiaomi.hardware.display.mihwcextension",
+    device_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: ["vendor/xiaomi/hardware/display/mihwcextension/*.aidl"],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+        {
+            version: "3",
+            imports: [],
+        },
+    ],
+}
