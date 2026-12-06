@@ -1,0 +1,77 @@
+//
+// SPDX-FileCopyrightText: 2020-2025 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+aidl_interface {
+    name: "vendor.xiaomi.hardware.aon",
+    soc_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: [
+        "vendor/xiaomi/hardware/aon/*.aidl",
+    ],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}
+
+aidl_interface {
+    name: "vendor.xiaomi.hardware.displayfeature_aidl",
+    soc_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: [
+        "vendor/xiaomi/hardware/displayfeature_aidl/*.aidl",
+    ],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "2",
+            imports: [],
+        },
+    ],
+}
+
+aidl_interface {
+    name: "vendor.xiaomi.hardware.quickcamera",
+    soc_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: [
+        "vendor/xiaomi/hardware/quickcamera/*.aidl",
+    ],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+        {
+            version: "2",
+            imports: [],
+        },
+    ],
+}
+
+aidl_interface {
+    name: "vendor.xiaomi.sensor.citsensorservice",
+    soc_specific: true,
+    owner: "xiaomi",
+    stability: "vintf",
+    srcs: ["vendor/xiaomi/sensor/citsensorservice/*.aidl"],
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}

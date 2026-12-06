@@ -73,23 +73,6 @@ aidl_interface {
 }
 
 aidl_interface {
-    name: "vendor.xiaomi.hardware.aon",
-    device_specific: true,
-    owner: "xiaomi",
-    stability: "vintf",
-    srcs: [
-        "vendor/xiaomi/hardware/aon/*.aidl",
-    ],
-    frozen: true,
-    versions_with_info: [
-        {
-            version: "1",
-            imports: [],
-        },
-    ],
-}
-
-aidl_interface {
     name: "vendor.xiaomi.hardware.camera.injection",
     device_specific: true,
     owner: "xiaomi",
@@ -169,23 +152,6 @@ aidl_interface {
 }
 
 aidl_interface {
-    name: "vendor.xiaomi.hardware.mediaeventgatherservice",
-    device_specific: true,
-    owner: "xiaomi",
-    stability: "vintf",
-    srcs: [
-        "vendor/xiaomi/hardware/mediaeventgatherservice/*.aidl",
-    ],
-    frozen: true,
-    versions_with_info: [
-        {
-            version: "1",
-            imports: [],
-        },
-    ],
-}
-
-aidl_interface {
     name: "vendor.xiaomi.sensor.camera",
     device_specific: true,
     owner: "xiaomi",
@@ -197,38 +163,6 @@ aidl_interface {
     versions_with_info: [
         {
             version: "1",
-            imports: [],
-        },
-    ],
-}
-
-aidl_interface {
-    name: "vendor.xiaomi.sensor.citsensorservice",
-    device_specific: true,
-    owner: "xiaomi",
-    stability: "vintf",
-    srcs: ["vendor/xiaomi/sensor/citsensorservice/*.aidl"],
-    frozen: true,
-    versions_with_info: [
-        {
-            version: "1",
-            imports: [],
-        },
-    ],
-}
-
-aidl_interface {
-    name: "vendor.xiaomi.hardware.displayfeature_aidl",
-    device_specific: true,
-    owner: "xiaomi",
-    stability: "vintf",
-    srcs: [
-        "vendor/xiaomi/hardware/displayfeature_aidl/*.aidl",
-    ],
-    frozen: true,
-    versions_with_info: [
-        {
-            version: "2",
             imports: [],
         },
     ],
@@ -295,27 +229,6 @@ aidl_interface {
     versions_with_info: [
         {
             version: "1",
-            imports: [],
-        },
-    ],
-}
-
-aidl_interface {
-    name: "vendor.xiaomi.hardware.quickcamera",
-    device_specific: true,
-    owner: "xiaomi",
-    stability: "vintf",
-    srcs: [
-        "vendor/xiaomi/hardware/quickcamera/*.aidl",
-    ],
-    frozen: true,
-    versions_with_info: [
-        {
-            version: "1",
-            imports: [],
-        },
-        {
-            version: "2",
             imports: [],
         },
     ],
